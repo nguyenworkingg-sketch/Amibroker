@@ -1,6 +1,102 @@
 {
   "runs": [
     {
+      "run_id": "17069da3748f",
+      "kind": "daily",
+      "started_at": "2026-11-24T14:08:55+07:00",
+      "finished_at": "2026-11-24T14:18:48+07:00",
+      "session": "2026-11-23",
+      "result": "success",
+      "message": "7 chien luoc ok, 0 loi",
+      "steps": [
+        {
+          "name": "probe",
+          "status": "ok",
+          "message": "database D:\\AmiBroker_VN\\Data, nen cuoi 2026-11-23"
+        },
+        {
+          "name": "prices",
+          "status": "ok",
+          "message": "615 phien x 1486 ma tu AmiBroker (24.6s)"
+        },
+        {
+          "name": "VCP",
+          "status": "created",
+          "strategy": "VCP",
+          "session": "2026-11-23",
+          "records": 3,
+          "seconds": 88.9,
+          "message": "created: 1"
+        },
+        {
+          "name": "WYCKOFF",
+          "status": "created",
+          "strategy": "WYCKOFF",
+          "session": "2026-11-23",
+          "records": 97,
+          "seconds": 54.3,
+          "message": "created: 1"
+        },
+        {
+          "name": "PULLBACK",
+          "status": "created",
+          "strategy": "PULLBACK",
+          "session": "2026-11-23",
+          "records": 5,
+          "seconds": 93.7,
+          "message": "created: 1"
+        },
+        {
+          "name": "RS",
+          "status": "created",
+          "strategy": "RS",
+          "session": "2026-11-23",
+          "records": 22,
+          "seconds": 119.9,
+          "message": "created: 1"
+        },
+        {
+          "name": "ROTATION",
+          "status": "created",
+          "strategy": "ROTATION",
+          "session": "2026-11-23",
+          "records": 16,
+          "seconds": 10.2,
+          "message": "created: 1"
+        },
+        {
+          "name": "HIGH_BETA",
+          "status": "created",
+          "strategy": "HIGH_BETA",
+          "session": "2026-11-23",
+          "records": 11,
+          "seconds": 86.7,
+          "message": "created: 1"
+        },
+        {
+          "name": "RSZ",
+          "status": "created",
+          "strategy": "RSZ",
+          "session": "2026-11-23",
+          "records": 47,
+          "seconds": 22.8,
+          "message": "created: 1"
+        },
+        {
+          "name": "_SECTORS",
+          "status": "ok",
+          "message": "1 phien nganh"
+        },
+        {
+          "name": "build",
+          "status": "ok",
+          "message": "274 phien, 151 file thay doi"
+        }
+      ],
+      "published": false,
+      "published_at": null
+    },
+    {
       "run_id": "81baf9790f36",
       "kind": "catchup",
       "started_at": "2026-11-23T15:23:31+07:00",
@@ -3066,85 +3162,85 @@
   "strategies": {
     "VCP": {
       "last_status": "created",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-11-20",
-      "last_success_at": "2026-11-23T15:30:09+07:00",
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
       "last_records": 3,
       "last_error": null
     },
     "WYCKOFF": {
       "last_status": "created",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-11-20",
-      "last_success_at": "2026-11-23T15:30:09+07:00",
-      "last_records": 99,
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
+      "last_records": 97,
       "last_error": null
     },
     "PULLBACK": {
       "last_status": "created",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-11-20",
-      "last_success_at": "2026-11-23T15:30:09+07:00",
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
       "last_records": 5,
       "last_error": null
     },
     "ROTATION": {
       "last_status": "created",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-11-20",
-      "last_success_at": "2026-11-23T15:30:09+07:00",
-      "last_records": 21,
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
+      "last_records": 16,
       "last_error": null
     },
     "RS": {
-      "last_status": "skipped",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
-      "last_message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-11-23 -> khong chay bu phien 2026-11-20",
-      "last_success_session": "2026-11-19",
-      "last_success_at": "2026-11-20T09:12:47+07:00",
+      "last_status": "created",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
+      "last_message": "created: 1",
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
       "last_records": 22,
       "last_error": null
     },
     "HIGH_BETA": {
-      "last_status": "skipped",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
-      "last_message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-11-23 -> khong chay bu phien 2026-11-20",
-      "last_success_session": "2026-11-19",
-      "last_success_at": "2026-11-20T09:12:47+07:00",
-      "last_records": 9,
+      "last_status": "created",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
+      "last_message": "created: 1",
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
+      "last_records": 11,
       "last_error": null
     },
     "RSZ": {
       "last_status": "created",
-      "last_run_at": "2026-11-23T15:30:09+07:00",
+      "last_run_at": "2026-11-24T14:18:48+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-11-20",
-      "last_success_at": "2026-11-23T15:30:09+07:00",
-      "last_records": 48,
+      "last_success_session": "2026-11-23",
+      "last_success_at": "2026-11-24T14:18:48+07:00",
+      "last_records": 47,
       "last_error": null
     }
   },
   "last_success": {
-    "run_id": "81baf9790f36",
-    "at": "2026-11-23T15:30:09+07:00",
-    "session": "2026-11-20",
-    "kind": "catchup"
+    "run_id": "17069da3748f",
+    "at": "2026-11-24T14:18:48+07:00",
+    "session": "2026-11-23",
+    "kind": "daily"
   },
   "last_run": {
-    "run_id": "81baf9790f36",
-    "kind": "catchup",
-    "started_at": "2026-11-23T15:23:31+07:00",
-    "finished_at": "2026-11-23T15:30:09+07:00",
-    "session": "2026-11-20",
+    "run_id": "17069da3748f",
+    "kind": "daily",
+    "started_at": "2026-11-24T14:08:55+07:00",
+    "finished_at": "2026-11-24T14:18:48+07:00",
+    "session": "2026-11-23",
     "result": "success",
-    "message": "5 chien luoc ok, 0 loi"
+    "message": "7 chien luoc ok, 0 loi"
   },
   "last_publication": {
-    "at": "2026-11-23T15:30:10+07:00",
-    "session": "2026-11-20"
+    "at": "2026-11-24T14:18:48+07:00",
+    "session": "2026-11-23"
   }
 }
