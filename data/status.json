@@ -1,6 +1,115 @@
 {
   "runs": [
     {
+      "run_id": "4cd941b34dec",
+      "kind": "catchup",
+      "started_at": "2026-12-22T15:15:02+07:00",
+      "finished_at": "2026-12-22T15:21:07+07:00",
+      "session": "2026-12-21",
+      "result": "success",
+      "message": "5 chien luoc ok, 0 loi",
+      "steps": [
+        {
+          "name": "probe",
+          "status": "ok",
+          "message": "database D:\\AmiBroker_VN\\Data, nen cuoi 2026-12-22"
+        },
+        {
+          "name": "probe",
+          "status": "ok",
+          "message": "AmiBroker co nen 2026-12-22 sau phien EOD 2026-12-21: chi tai tao den 2026-12-21"
+        },
+        {
+          "name": "prices",
+          "status": "ok",
+          "message": "614 phien x 1486 ma tu AmiBroker (24.3s)"
+        },
+        {
+          "name": "RS",
+          "status": "skipped",
+          "strategy": "RS",
+          "session": "2026-12-21",
+          "message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-12-22 -> khong chay bu phien 2026-12-21"
+        },
+        {
+          "name": "HIGH_BETA",
+          "status": "skipped",
+          "strategy": "HIGH_BETA",
+          "session": "2026-12-21",
+          "message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-12-22 -> khong chay bu phien 2026-12-21"
+        },
+        {
+          "name": "VCP",
+          "status": "created",
+          "strategy": "VCP",
+          "session": "2026-12-21",
+          "records": 3,
+          "seconds": 78.2,
+          "message": "created: 1"
+        },
+        {
+          "name": "WYCKOFF",
+          "status": "created",
+          "strategy": "WYCKOFF",
+          "session": "2026-12-21",
+          "records": 86,
+          "seconds": 54.3,
+          "message": "created: 1"
+        },
+        {
+          "name": "PULLBACK",
+          "status": "created",
+          "strategy": "PULLBACK",
+          "session": "2026-12-21",
+          "records": 7,
+          "seconds": 95.7,
+          "message": "created: 1"
+        },
+        {
+          "name": "ROTATION",
+          "status": "created",
+          "strategy": "ROTATION",
+          "session": "2026-12-21",
+          "records": 21,
+          "seconds": 12.8,
+          "message": "created: 1"
+        },
+        {
+          "name": "RSZ",
+          "status": "created",
+          "strategy": "RSZ",
+          "session": "2026-12-21",
+          "records": 64,
+          "seconds": 24.3,
+          "message": "created: 1"
+        },
+        {
+          "name": "_SECTORS",
+          "status": "ok",
+          "message": "1 phien nganh"
+        },
+        {
+          "name": "build",
+          "status": "ok",
+          "message": "292 phien, 177 file thay doi"
+        }
+      ],
+      "published": false,
+      "published_at": null
+    },
+    {
+      "run_id": "65c1e9841a2c",
+      "kind": "daily",
+      "started_at": "2026-12-22T09:25:51+07:00",
+      "finished_at": "2026-12-22T09:25:51+07:00",
+      "session": null,
+      "result": "skipped",
+      "message": "Dang chay: dnse_live.py (pid 34308) -> hoan de khong xung dot voi AmiBroker",
+      "steps": [],
+      "published": false,
+      "published_at": null
+    },
+    {
       "run_id": "1af9573da35f",
       "kind": "catchup",
       "started_at": "2026-12-21T15:15:02+07:00",
@@ -4200,233 +4309,58 @@
       ],
       "published": false,
       "published_at": null
-    },
-    {
-      "run_id": "869f9c98157b",
-      "kind": "daily",
-      "started_at": "2026-10-21T16:06:48+07:00",
-      "finished_at": "2026-10-21T16:14:21+07:00",
-      "session": "2026-10-21",
-      "result": "success",
-      "message": "6 chien luoc ok, 0 loi",
-      "steps": [
-        {
-          "name": "probe",
-          "status": "ok",
-          "message": "database D:\\AmiBroker_VN\\Data, nen cuoi 2026-10-21"
-        },
-        {
-          "name": "prices",
-          "status": "ok",
-          "message": "615 phien x 1482 ma tu AmiBroker (13.4s)"
-        },
-        {
-          "name": "VCP",
-          "status": "created",
-          "strategy": "VCP",
-          "session": "2026-10-21",
-          "records": 7,
-          "seconds": 69.5,
-          "message": "created: 1"
-        },
-        {
-          "name": "WYCKOFF",
-          "status": "created",
-          "strategy": "WYCKOFF",
-          "session": "2026-10-21",
-          "records": 94,
-          "seconds": 49.0,
-          "message": "created: 1"
-        },
-        {
-          "name": "PULLBACK",
-          "status": "created",
-          "strategy": "PULLBACK",
-          "session": "2026-10-21",
-          "records": 10,
-          "seconds": 84.7,
-          "message": "created: 1"
-        },
-        {
-          "name": "RS",
-          "status": "created",
-          "strategy": "RS",
-          "session": "2026-10-21",
-          "records": 22,
-          "seconds": 88.1,
-          "message": "created: 1"
-        },
-        {
-          "name": "ROTATION",
-          "status": "created",
-          "strategy": "ROTATION",
-          "session": "2026-10-21",
-          "records": 42,
-          "seconds": 6.2,
-          "message": "created: 1"
-        },
-        {
-          "name": "HIGH_BETA",
-          "status": "created",
-          "strategy": "HIGH_BETA",
-          "session": "2026-10-21",
-          "records": 6,
-          "seconds": 99.9,
-          "message": "created: 1; canh bao: 17 dong co so cot khac tieu de (dong dau: 5)"
-        },
-        {
-          "name": "_SECTORS",
-          "status": "ok",
-          "message": "1 phien nganh"
-        },
-        {
-          "name": "build",
-          "status": "ok",
-          "message": "253 phien, 151 file thay doi"
-        }
-      ],
-      "published": false,
-      "published_at": null
-    },
-    {
-      "run_id": "d4b9f0a25660",
-      "kind": "catchup",
-      "started_at": "2026-10-21T15:15:03+07:00",
-      "finished_at": "2026-10-21T15:20:01+07:00",
-      "session": "2026-10-20",
-      "result": "success",
-      "message": "4 chien luoc ok, 0 loi",
-      "steps": [
-        {
-          "name": "probe",
-          "status": "ok",
-          "message": "database D:\\AmiBroker_VN\\Data, nen cuoi 2026-10-21"
-        },
-        {
-          "name": "probe",
-          "status": "ok",
-          "message": "AmiBroker co nen 2026-10-21 sau phien EOD 2026-10-20: chi tai tao den 2026-10-20"
-        },
-        {
-          "name": "prices",
-          "status": "ok",
-          "message": "615 phien x 1482 ma tu AmiBroker (22.8s)"
-        },
-        {
-          "name": "RS",
-          "status": "skipped",
-          "strategy": "RS",
-          "session": "2026-10-20",
-          "message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-10-21 -> khong chay bu phien 2026-10-20"
-        },
-        {
-          "name": "HIGH_BETA",
-          "status": "skipped",
-          "strategy": "HIGH_BETA",
-          "session": "2026-10-20",
-          "message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-10-21 -> khong chay bu phien 2026-10-20"
-        },
-        {
-          "name": "VCP",
-          "status": "created",
-          "strategy": "VCP",
-          "session": "2026-10-20",
-          "records": 6,
-          "seconds": 69.6,
-          "message": "created: 1"
-        },
-        {
-          "name": "WYCKOFF",
-          "status": "created",
-          "strategy": "WYCKOFF",
-          "session": "2026-10-20",
-          "records": 91,
-          "seconds": 48.6,
-          "message": "created: 1"
-        },
-        {
-          "name": "PULLBACK",
-          "status": "created",
-          "strategy": "PULLBACK",
-          "session": "2026-10-20",
-          "records": 13,
-          "seconds": 89.0,
-          "message": "created: 1"
-        },
-        {
-          "name": "ROTATION",
-          "status": "created",
-          "strategy": "ROTATION",
-          "session": "2026-10-20",
-          "records": 47,
-          "seconds": 7.0,
-          "message": "created: 1"
-        },
-        {
-          "name": "_SECTORS",
-          "status": "ok",
-          "message": "1 phien nganh"
-        },
-        {
-          "name": "build",
-          "status": "ok",
-          "message": "252 phien, 133 file thay doi"
-        }
-      ],
-      "published": false,
-      "published_at": null
     }
   ],
   "strategies": {
     "VCP": {
       "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-12-18",
-      "last_success_at": "2026-12-21T15:25:29+07:00",
-      "last_records": 4,
+      "last_success_session": "2026-12-21",
+      "last_success_at": "2026-12-22T15:21:07+07:00",
+      "last_records": 3,
       "last_error": null
     },
     "WYCKOFF": {
       "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-12-18",
-      "last_success_at": "2026-12-21T15:25:29+07:00",
-      "last_records": 84,
+      "last_success_session": "2026-12-21",
+      "last_success_at": "2026-12-22T15:21:07+07:00",
+      "last_records": 86,
       "last_error": null
     },
     "PULLBACK": {
       "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-12-18",
-      "last_success_at": "2026-12-21T15:25:29+07:00",
-      "last_records": 5,
+      "last_success_session": "2026-12-21",
+      "last_success_at": "2026-12-22T15:21:07+07:00",
+      "last_records": 7,
       "last_error": null
     },
     "ROTATION": {
       "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-12-18",
-      "last_success_at": "2026-12-21T15:25:29+07:00",
-      "last_records": 20,
+      "last_success_session": "2026-12-21",
+      "last_success_at": "2026-12-22T15:21:07+07:00",
+      "last_records": 21,
       "last_error": null
     },
     "RS": {
-      "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
-      "last_message": "created: 1",
+      "last_status": "skipped",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
+      "last_message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-12-22 -> khong chay bu phien 2026-12-21",
       "last_success_session": "2026-12-18",
       "last_success_at": "2026-12-21T15:25:29+07:00",
       "last_records": 22,
       "last_error": null
     },
     "HIGH_BETA": {
-      "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
-      "last_message": "created: 1",
+      "last_status": "skipped",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
+      "last_message": "Chi tinh duoc phien cuoi; AmiBroker dang co nen 2026-12-22 -> khong chay bu phien 2026-12-21",
       "last_success_session": "2026-12-18",
       "last_success_at": "2026-12-21T15:25:29+07:00",
       "last_records": 9,
@@ -4434,31 +4368,31 @@
     },
     "RSZ": {
       "last_status": "created",
-      "last_run_at": "2026-12-21T15:25:29+07:00",
+      "last_run_at": "2026-12-22T15:21:07+07:00",
       "last_message": "created: 1",
-      "last_success_session": "2026-12-18",
-      "last_success_at": "2026-12-21T15:25:29+07:00",
-      "last_records": 66,
+      "last_success_session": "2026-12-21",
+      "last_success_at": "2026-12-22T15:21:07+07:00",
+      "last_records": 64,
       "last_error": null
     }
   },
   "last_success": {
-    "run_id": "1af9573da35f",
-    "at": "2026-12-21T15:25:29+07:00",
-    "session": "2026-12-18",
+    "run_id": "4cd941b34dec",
+    "at": "2026-12-22T15:21:07+07:00",
+    "session": "2026-12-21",
     "kind": "catchup"
   },
   "last_run": {
-    "run_id": "1af9573da35f",
+    "run_id": "4cd941b34dec",
     "kind": "catchup",
-    "started_at": "2026-12-21T15:15:02+07:00",
-    "finished_at": "2026-12-21T15:25:29+07:00",
-    "session": "2026-12-18",
+    "started_at": "2026-12-22T15:15:02+07:00",
+    "finished_at": "2026-12-22T15:21:07+07:00",
+    "session": "2026-12-21",
     "result": "success",
-    "message": "7 chien luoc ok, 0 loi"
+    "message": "5 chien luoc ok, 0 loi"
   },
   "last_publication": {
-    "at": "2026-12-21T15:25:29+07:00",
-    "session": "2026-12-18"
+    "at": "2026-12-22T15:21:07+07:00",
+    "session": "2026-12-21"
   }
 }
