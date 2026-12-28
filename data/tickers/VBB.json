@@ -1,0 +1,1 @@
+{"ticker":"VBB","name":"VietBank","exchange":"HOSE","sector":null,"timeline":[{"date":"2026-12-24","s":{"RSZ":[0.34,44,"NEW","Từ Cải thiện"]}}],"rs":[["2026-12-24",86.5]],"close":[["2026-12-24",11.2]],"episodes":[{"strategy_id":"RSZ","start":"2026-12-24","status":"NEW","score":0.34,"origin":"backfill","forward":{"5":null,"10":null,"20":null,"40":null,"60":null}}]}
